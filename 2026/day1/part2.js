@@ -1,4 +1,5 @@
 // This concludes the warm-up. Now back to my regular work.
+// https://adventofcode.com/2026/day/1#part2
 // hiimjasmine00 December 1, 2026 8:16am (08:16-05:00) EST
 
 const fs = require("fs");
