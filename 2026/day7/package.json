@@ -1,0 +1,23 @@
+{
+  "name": "day7",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0",
+  "dependencies": {
+    "z3-solver": "^5.5.0"
+  }
+}
